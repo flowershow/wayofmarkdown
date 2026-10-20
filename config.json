@@ -12,6 +12,10 @@
   ],
   "description": "Markdown is the universal language of the web. Learn how to use it — and the markdown-based tool ecosystem — to build websites, docs and knowledge bases you own.",
   "analytics": "G-HZH2GBB7K8",
+  "umami": {
+    "websiteId": "20b8f7e9-d268-4a3e-ab56-5e1067e78825",
+    "src": "https://umami.lifeitself.org/script.js"
+  },
   "showSidebar": false,
   "favicon": "/assets/logo/seal.svg",
   "showEditLink": true,
