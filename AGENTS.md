@@ -24,6 +24,10 @@ Published prose must sound like Rufus, not like AI. This is a hard requirement (
 2. **Run `python3 scripts/voice-lint.py`** before committing prose. It must pass (suppress genuine false positives inline with `<!-- voice-lint-ok: reason -->`). The lint is the floor, not the voice: after it passes, read a paragraph aloud — if it sounds like a keynote, rewrite it.
 3. **When Rufus has a draft, start from it and edit lightly.** Never rewrite his text into polished-AI register; keep his phrasings, jokes and asides. His originals: `docs/manifesto/draft-2026-01.md`, `markdown-database.md`, rufuspollock.com.
 
+## Outreach
+
+Outreach material (launch and campaign plans, HN/Reddit/social posts, outreach emails, dev.to pieces) lives in the [`flowershow/marketing`](https://github.com/flowershow/marketing) repo, tagged `site: wayofmarkdown`. Content and SEO strategy (`docs/plans/marketing.md`, `docs/plans/content-map.md`) stays here.
+
 ## Content conventions
 
 - **Structure**: mostly-flat top level with SEO slugs. Guides: `markdown-<x>.md` (index: `markdown-based.md`). Per-app articles: `markdown-in-<x>.md` (hub: `everywhere.md`). Tutorials and howtos: `learn/`. Notes/tools/workflows: `kb/`. Philosophy: `why.md`, `manifesto.md`.
@@ -63,7 +67,7 @@ videos.md, llms.txt                 media index; AI-engine manifest
 playground.html, tai-chi*.html      raw HTML pages, published but in contentHide
 hero-mark.html                      animated brand mark; source of every asset in assets/brand/
 press.md, assets/brand/             public press kit and its rendered logo/GIF/PNG assets
-docs/                               internal: vision, naming, plans, launch kit, manifesto sources (NOT published)
+docs/                               internal: vision, naming, plans, manifesto sources (NOT published)
 scripts/                            voice-lint.py, link-check.py, check-tai-chi.mjs
 .claude/skills/write-like-me/       voice skill + profile
 ```
